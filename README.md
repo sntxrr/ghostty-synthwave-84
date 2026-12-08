@@ -4,6 +4,11 @@ Neon pink and cyan over a purple dusk: a port of Robb Owen's
 [SynthWave '84](https://github.com/robb0wen/synthwave-vscode) VS Code theme
 for your terminal.
 
+![A shell using the SynthWave '84 palette](screenshots/ghostty.png)
+
+<sub>`git log`, `git diff`, all 16 colors and `ls`, rendered with
+[VHS](https://github.com/charmbracelet/vhs) using this theme's palette.</sub>
+
 It pairs with a theme for the [herdr](https://herdr.dev) workspace manager,
 so the panes and the chrome around them share one palette:
 [herdr-synthwave-84](https://github.com/sntxrr/herdr-synthwave-84).
