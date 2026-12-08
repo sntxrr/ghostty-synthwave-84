@@ -1,0 +1,33 @@
+# SynthWave '84 -- neon pink and cyan over a purple dusk, for Ghostty.
+# https://github.com/sntxrr/ghostty-synthwave-84
+# Companion to the herdr theme at https://github.com/sntxrr/herdr-synthwave-84.
+# Colors from Robb Owen's SynthWave '84 VS Code theme
+# (https://github.com/robb0wen/synthwave-vscode): its terminal.* colors,
+# with black, white and blue filled in from the editor palette. Unofficial port.
+
+# normal
+palette = 0=#171520
+palette = 1=#fe4450
+palette = 2=#72f1b8
+palette = 3=#f3e70f
+palette = 4=#2ee2fa
+palette = 5=#ff7edb
+palette = 6=#03edf9
+palette = 7=#b6b1b1
+# bright -- bright black is the comment purple, so dim text stays readable
+palette = 8=#848bbd
+palette = 9=#fe4450
+palette = 10=#09f7a0
+palette = 11=#fede5d
+palette = 12=#2ee2fa
+palette = 13=#ff7edb
+palette = 14=#36f9f6
+palette = 15=#ffffff
+
+background = #262335
+foreground = #ffffff
+cursor-color = #f97e72
+cursor-text = #241b2f
+selection-background = #413e4e
+selection-foreground = #ffffff
+split-divider-color = #495495
